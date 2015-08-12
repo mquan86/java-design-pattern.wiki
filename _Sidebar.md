@@ -1,3 +1,6 @@
-# [[Home]]
-## Creational
-### [[Singleton]]
+[[Home]]
+* Creational
+    * [[Singleton]]
+    * [[Factory]]
+* Structural
+* Behavior

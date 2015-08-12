@@ -1,6 +1,6 @@
 [[Home]]
 * Creational
     * [[Singleton]]
-    * [[Factory method]]
+    * [[Factory Method]]
 * Structural
 * Behavior

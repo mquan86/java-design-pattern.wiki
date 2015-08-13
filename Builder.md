@@ -7,7 +7,7 @@ This pattern is a little bit different from the Builder pattern in GoF book. Thi
 
 There is a improvement pattern of this, [[Step Builder]] which guarantee step by step build of a object.
 
-![](https://github.com/mquan86/java-design-pattern/blob/master/src/main/resources/com/mquan86/pattern/creational/builder/example/BuilderDiagram.png)
+![](https://github.com/mquan86/java-design-pattern/blob/master/src/main/resources/com/mquan86/pattern/creational/builder/BuilderDiagram.png)
 # Example
 A complex object such as document file will have many properties to be initialized. If we use the normal constructor there will too much constructors and parameters. Therefore we can use builder to build a basic object with required/important properties first, we can add others optional properties later and build a complete object final.
 

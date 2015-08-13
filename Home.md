@@ -1,1 +1,9 @@
-Java Design Pattern
+[[Home]]
+* Creational
+    * [[Singleton]]
+    * [[Factory Method]]
+    * [[Abstract Factory]]
+    * [[Builder]]
+    * [[Prototype]]
+* Structural
+* Behavior
